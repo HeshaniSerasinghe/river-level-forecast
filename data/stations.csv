@@ -1,0 +1,40 @@
+station,river,basin,lat,lon,alert_level_m,minor_flood_level_m,major_flood_level_m,upstream,modelled
+Badalgama,Maha Oya,Maha Oya,7.2931,79.9777,5.0,6.2,9.6,Giriulla,True
+Baddegama,Gin Ganga,Gin Ganga,6.1775,80.1805,3.5,4.0,5.0,Thawalama,True
+Deraniyagala,Seethawaka Ganga,Kelani Ganga,6.9258,80.3392,4.8,5.8,7.0,,True
+Dunamale,Aththanagalu Oya,Aththanagalu Oya,7.113,80.079,3.3,4.4,5.5,,True
+Ellagawa,Kalu Ganga,Kalu Ganga,6.7304,80.2131,10.0,10.7,12.2,Rathnapura,True
+Galgamuwa,Mee Oya,Mee Oya,7.9684,80.2614,4.84,5.94,8.0,,False
+Giriulla,Maha Oya,Maha Oya,7.3303,80.1243,5.5,6.5,7.5,,True
+Glencourse,Kelani Ganga,Kelani Ganga,6.9757,80.1866,15.0,15.5,19.0,Kithulgala;Deraniyagala;Holombuwa,True
+Hanwella,Kelani Ganga,Kelani Ganga,6.9105,80.0813,6.5,7.5,9.5,Glencourse,True
+Holombuwa,Gurugoda Oya,Kelani Ganga,7.1886,80.2738,3.0,4.0,6.0,,True
+Horowpothana,Yan Oya,Yan Oya,8.5771,80.8812,6.0,7.5,10.5,,True
+Kalawellawa (Millakanda),Kuda Ganga,Kalu Ganga,6.6315,80.1607,5.0,6.5,8.0,Magura,True
+Katharagama,Menik Ganga,Menik Ganga,6.4184,81.3316,4.0,4.6,6.5,,True
+Kithulgala,Kelani Ganga,Kelani Ganga,6.9853,80.4254,3.0,4.0,6.0,Norwood,True
+Kuda Oya,Kuda Oya,Kirindi Oya,6.5313,81.1193,6.9,8.4,8.8,,True
+Magura,Maguru Ganga,Kalu Ganga,6.5137,80.244,4.0,6.0,7.5,,True
+Manampitiya,Mahaweli Ganga,Mahaweli Ganga,7.9133,81.089,3.0,4.3,6.0,Peradeniya;Thaldena,True
+Moragaswewa,Deduru Oya,Deduru Oya,7.7319,80.243,4.75,6.0,7.0,,True
+Moraketiya,Walawe Ganga,Walawe Ganga,6.3451,80.902,3.0,5.0,7.0,,True
+Nagalagam Street,Kelani Ganga,Kelani Ganga,6.9603,79.8786,1.2192,1.524,2.1336,Hanwella,True
+Nakkala,Kumbukkan Oya,Kumbukkan Oya,6.8903,81.2979,5.0,6.0,7.5,,True
+Nawalapitiya,Mahaweli Ganga,Mahaweli Ganga,7.046,80.5262,3.5,5.0,6.0,,True
+Norwood,Kehelgamu Oya,Kelani Ganga,6.8396,80.6124,1.5,3.0,4.5,,True
+Padiyathalawa,Maduru Oya,Maduru Oya,7.3827,81.1948,4.0,4.5,6.0,,True
+Panadugama,Nilwala Ganga,Nilwala Ganga,6.1101,80.4807,5.0,6.0,7.5,Pitabeddara,True
+Peradeniya,Mahaweli Ganga,Mahaweli Ganga,7.2642,80.5936,5.0,7.0,9.0,Nawalapitiya,True
+Pitabeddara,Nilwala Ganga,Nilwala Ganga,6.2071,80.4504,4.0,5.0,6.5,Urawa,True
+Putupaula,Kalu Ganga,Kalu Ganga,6.6116,80.0597,3.0,4.0,5.0,Ellagawa;Kalawellawa (Millakanda),True
+Rathnapura,Kalu Ganga,Kalu Ganga,6.6899,80.3803,5.2,7.5,9.5,,True
+Siyambalanduwa,Heda Oya,Heda Oya,6.9055,81.5454,4.5,6.0,7.0,,True
+Thaldena,Badulu Oya,Mahaweli Ganga,7.0927,81.0487,3.0,4.0,5.0,,True
+Thalgahagoda,Nilwala Ganga,Nilwala Ganga,6.0123,80.5348,1.4,1.7,2.8,Panadugama,True
+Thanamalwila,Kirindi Oya,Kirindi Oya,6.4428,81.1389,4.0,5.0,5.5,Wellawaya;Kuda Oya,True
+Thanthirimale,Malwathu Oya,Malwathu Oya,8.5808,80.284,5.0,6.8,7.8,,False
+Thawalama,Gin Ganga,Gin Ganga,6.3429,80.3319,4.0,6.0,7.5,,True
+Urawa,Urubokka Ganga,Nilwala Ganga,6.2365,80.5663,2.5,4.0,6.0,,True
+Wellawaya,Kirindi Oya,Kirindi Oya,6.7332,81.1099,4.4,5.4,5.9,,True
+Weraganthota,Mahaweli Ganga,Mahaweli Ganga,7.33,80.9879,5.0,6.0,8.0,,False
+Yaka Wewa,Mukunu Oya,Ma Oya,8.7265,80.6751,4.0,5.0,6.0,,True
