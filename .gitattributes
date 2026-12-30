@@ -1,0 +1,4 @@
+# Keep model and data files exactly as they are on every computer.
+# Without this, Windows changes their line endings and the models crash.
+models/* -text
+data/* -text
