@@ -1,0 +1,11 @@
+{
+  "validation_rmse": 0.27045438920851844,
+  "params": {
+    "learning_rate": 0.02214625056978918,
+    "num_leaves": 72,
+    "min_child_samples": 22,
+    "colsample_bytree": 0.9239091854720283,
+    "subsample": 0.7043133804419778,
+    "reg_lambda": 0.1468904239393504
+  }
+}
