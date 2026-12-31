@@ -1,0 +1,8 @@
+{
+  "lightgbm_weight": 0.6,
+  "validation_rmse": {
+    "LightGBM": 0.2692525273850408,
+    "CatBoost": 0.2716866037028987,
+    "Ensemble": 0.26782327330906164
+  }
+}
