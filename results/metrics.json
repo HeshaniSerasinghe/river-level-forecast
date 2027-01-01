@@ -1,0 +1,64 @@
+{
+  "horizon_hours": 6,
+  "test_rows": 46519,
+  "test_period": [
+    "2026-11-01 00:00:00",
+    "2026-12-29 17:00:00"
+  ],
+  "stations": 36,
+  "scores": {
+    "No change": {
+      "MAE_m": 0.199818,
+      "RMSE_m": 0.386912,
+      "skill_vs_no_change_%": 0.0,
+      "MAE_when_level_moves_m": 0.705172
+    },
+    "Ridge regression": {
+      "MAE_m": 0.18367,
+      "RMSE_m": 0.352799,
+      "skill_vs_no_change_%": 16.9,
+      "MAE_when_level_moves_m": 0.579187
+    },
+    "Decision tree": {
+      "MAE_m": 0.181102,
+      "RMSE_m": 0.347716,
+      "skill_vs_no_change_%": 19.2,
+      "MAE_when_level_moves_m": 0.556424
+    },
+    "LightGBM": {
+      "MAE_m": 0.147811,
+      "RMSE_m": 0.30514,
+      "skill_vs_no_change_%": 37.8,
+      "MAE_when_level_moves_m": 0.443283
+    },
+    "CatBoost": {
+      "MAE_m": 0.15272,
+      "RMSE_m": 0.310304,
+      "skill_vs_no_change_%": 35.7,
+      "MAE_when_level_moves_m": 0.453082
+    },
+    "Ensemble": {
+      "MAE_m": 0.14808,
+      "RMSE_m": 0.305135,
+      "skill_vs_no_change_%": 37.8,
+      "MAE_when_level_moves_m": 0.444247
+    }
+  },
+  "warnings": {
+    "Main prediction reaches alert level": {
+      "new_alert_hours": 366.0,
+      "caught": 65.0,
+      "caught_%": 17.8,
+      "warnings_given": 128.0,
+      "warnings_correct_%": 50.8
+    },
+    "Top of range reaches alert level": {
+      "new_alert_hours": 366.0,
+      "caught": 148.0,
+      "caught_%": 40.4,
+      "warnings_given": 539.0,
+      "warnings_correct_%": 27.5
+    }
+  },
+  "inside_range_%": 72.0
+}
